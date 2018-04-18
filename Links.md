@@ -1,3 +1,5 @@
 https://wiki.wemos.cc/products:d1:d1_mini_pro
 
 https://www.home-assistant.io/components/notify/
+
+https://www.espressif.com/sites/default/files/documentation/0a-esp8266ex_datasheet_en.pdf
