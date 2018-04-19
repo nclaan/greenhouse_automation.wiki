@@ -1,1 +1,1 @@
-Welcome to the greenhouse_automation wiki!
+Welcome to GREC's Greenhouse Automation wiki!
