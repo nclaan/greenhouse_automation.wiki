@@ -11,3 +11,5 @@ https://cdn-shop.adafruit.com/datasheets/BST-BME280_DS001-10.pdf
 http://www.circuitbasics.com/wp-content/uploads/2015/11/SRD-05VDC-SL-C-Datasheet.pdf
 
 https://github.com/home-assistant/pi-gen/releases/tag/v.1.3.2
+
+https://github.com/knolleary/pubsubclient
