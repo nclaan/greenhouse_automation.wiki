@@ -13,3 +13,5 @@ http://www.circuitbasics.com/wp-content/uploads/2015/11/SRD-05VDC-SL-C-Datasheet
 https://github.com/home-assistant/pi-gen/releases/tag/v.1.3.2
 
 https://github.com/knolleary/pubsubclient
+
+weather station from a raspberry pi https://www.raspberrypi.org/education/weather-station/ not for this year but a potential future expansion idea. 
