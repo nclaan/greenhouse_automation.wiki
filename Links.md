@@ -14,5 +14,5 @@ https://github.com/home-assistant/pi-gen/releases/tag/v.1.3.2
 
 https://github.com/knolleary/pubsubclient
 
-https://www.raspberrypi.org/education/weather-station/ weather station from a raspberry pi
+https://www.raspberrypi.org/education/weather-station/ *weather station from a raspberry pi*
  (not for this year but a potential future expansion idea.) 
