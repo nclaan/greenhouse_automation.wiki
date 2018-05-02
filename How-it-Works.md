@@ -8,6 +8,6 @@ MQTT will also be used to document data from greenhouse.
 
 ESP could be hardwired/coded with the data set to allow them to do their own thing or allow the MQTT to send the data from the pi.
 
-Going to use wifi to send signals from pi
+DHCP Server used so each ESP can have their own IP's
 
 WEMOS DI minipro can host MQTT. *But they mostly do nothing.*
