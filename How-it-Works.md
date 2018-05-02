@@ -2,4 +2,8 @@ Using Hassbian
 
 Going to use mosquito protocol AKA MQTT
 
-Going to have manual override
+ESP will always run it's own program, 8MQTT will take over if necessary to allow manual override.
+
+MQTT will also be used to document data from greenhouse.
+
+ESP could be hardwired/coded with the data set to allow them to do their own thing or allow the MQTT to send the data from the pi.
