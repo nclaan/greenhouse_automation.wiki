@@ -16,3 +16,5 @@ https://github.com/knolleary/pubsubclient *Arduino Client for MQTT*
 
 https://www.raspberrypi.org/education/weather-station/ *Weather Station from a Raspberry Pi*
  (not for this year but a potential future expansion idea.) 
+
+https://sites.google.com/site/summerfuelrobots/arduino-sensor-tutorials/2-channel-relay-module *How to use the Relay*
