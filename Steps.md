@@ -1,1 +1,1 @@
-*Succ
+*Succ*
