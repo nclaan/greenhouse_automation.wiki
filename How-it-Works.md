@@ -12,6 +12,6 @@ DHCP Server used so each ESP can have their own IP's
 
 WEMOS DI minipro can host MQTT. *But they will mostly do nothing.*
 
-Yield Code special to esp8266 will be used
+Yield Code specific to esp8266 will be used
 
 Every 7 seconds the watchdogs intervene and do a hardware reset. Every 3 second if nothing is called it will do a software reset
