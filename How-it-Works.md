@@ -11,3 +11,5 @@ ESP could be hardwired/coded with the data set to allow them to do their own thi
 DHCP Server used so each ESP can have their own IP's
 
 WEMOS DI minipro can host MQTT. *But they will mostly do nothing.*
+
+Yield Code special to esp8266 will be used
