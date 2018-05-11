@@ -2,11 +2,11 @@
 
 [[How to set up Hassbian|https://www.home-assistant.io/getting-started/]] 
 
-https://www.home-assistant.io/components/notify/ *Notify Command for Code*
+[[Notify Command for Code|https://www.home-assistant.io/components/notify/]]
 
-https://www.espressif.com/sites/default/files/documentation/0a-esp8266ex_datasheet_en.pdf *ESP8266 Datasheet*
+[[ESP8266 Datasheet|https://www.espressif.com/sites/default/files/documentation/0a-esp8266ex_datasheet_en.pdf]]
 
-https://cdn-shop.adafruit.com/datasheets/BST-BME280_DS001-10.pdf *BME280 Datasheet*
+[[BME280 Datasheet|https://cdn-shop.adafruit.com/datasheets/BST-BME280_DS001-10.pdf]]
 
 http://www.circuitbasics.com/wp-content/uploads/2015/11/SRD-05VDC-SL-C-Datasheet.pdf *Relay Datasheet*
 
