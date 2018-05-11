@@ -1,4 +1,4 @@
-![](http://i.imgur.com/CWrTHX5.gif)Welcome to GREC's Greenhouse Automation wiki!
+Welcome to GREC's Greenhouse Automation wiki!
 
 *Index*
 
