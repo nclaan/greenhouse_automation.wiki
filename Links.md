@@ -1,6 +1,6 @@
 [[WEMOS D1 Mini Pro Data|https://wiki.wemos.cc/products:d1:d1_mini_pro]] 
 
-https://www.home-assistant.io/getting-started/ *How to set up Hassbian*
+[[How to set up Hassbian|https://www.home-assistant.io/getting-started/]] 
 
 https://www.home-assistant.io/components/notify/ *Notify Command for Code*
 
