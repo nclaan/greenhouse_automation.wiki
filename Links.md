@@ -1,4 +1,4 @@
-[[https://wiki.wemos.cc/products:d1:d1_mini_pro/WEMOS D1 Mini Pro Data]] 
+[[https://wiki.wemos.cc/products:d1:d1_mini_pro|WEMOS D1 Mini Pro Data]] 
 
 https://www.home-assistant.io/getting-started/ *How to set up Hassbian*
 
