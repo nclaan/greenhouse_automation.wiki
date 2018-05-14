@@ -9,4 +9,5 @@ Welcome to GREC's Greenhouse Automation wiki!
 [[Fans|https://github.com/nclaan/greenhouse_automation/wiki/Fans]]
 
 [[Links|https://github.com/nclaan/greenhouse_automation/wiki/Links]]
+
 [[Temperature Sensors|https://github.com/nclaan/greenhouse_automation/wiki/Temperature-Sensors]]
