@@ -1,6 +1,6 @@
 Welcome to GREC's Greenhouse Automation wiki!
 
-*Index*
+**Index**
 
 [[How it Works|https://github.com/nclaan/greenhouse_automation/wiki/How-it-Works]]
 
