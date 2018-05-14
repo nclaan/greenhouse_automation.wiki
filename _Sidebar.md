@@ -1,6 +1,6 @@
 **Index**
 
-[[How it Works|https://github.com/nclaan/greenhouse_automation/wiki/How-it-Works]]
+[[Basic Setup|https://github.com/nclaan/greenhouse_automation/wiki/Basic-Setup]]
 
 [[ESP8266|https://github.com/nclaan/greenhouse_automation/wiki/ESP8266]]
 
