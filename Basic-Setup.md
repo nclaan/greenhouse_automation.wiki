@@ -1,3 +1,5 @@
+This page will give a basic idea of what this project uses.
+
 Using Hassbian
 
 Going to use mosquito protocol AKA MQTT
