@@ -6,4 +6,6 @@ Welcome to GREC's Greenhouse Automation wiki!
 
 [[ESP8266|https://github.com/nclaan/greenhouse_automation/wiki/ESP8266]]
 
+[[Fans|https://github.com/nclaan/greenhouse_automation/wiki/Fans]]
+
 [[Links|https://github.com/nclaan/greenhouse_automation/wiki/Links]]
