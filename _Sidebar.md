@@ -1,5 +1,7 @@
 **Index**
 
+[[Home|https://github.com/nclaan/greenhouse_automation/wiki]]
+
 [[Basic Setup|https://github.com/nclaan/greenhouse_automation/wiki/Basic-Setup]]
 
 [[ESP8266|https://github.com/nclaan/greenhouse_automation/wiki/ESP8266]]
