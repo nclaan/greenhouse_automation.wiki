@@ -10,6 +10,6 @@
 
 [[Temperature Sensors|https://github.com/nclaan/greenhouse_automation/wiki/Temperature-Sensors]]
 
-[[Links|https://github.com/nclaan/greenhouse_automation/wiki/Links]]
-
 [[Water Pump|https://github.com/nclaan/greenhouse_automation/wiki/Water-Pump]]
+
+[[Links|https://github.com/nclaan/greenhouse_automation/wiki/Links]]
