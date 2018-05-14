@@ -6,6 +6,7 @@
 
 [[Fans|https://github.com/nclaan/greenhouse_automation/wiki/Fans]]
 
+[[Temperature Sensors|https://github.com/nclaan/greenhouse_automation/wiki/Temperature-Sensors]]
+
 [[Links|https://github.com/nclaan/greenhouse_automation/wiki/Links]]
 
-[[Temperature Sensors|https://github.com/nclaan/greenhouse_automation/wiki/Temperature-Sensors]]
