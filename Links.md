@@ -12,11 +12,11 @@
 
 [[Hassbian Download|https://github.com/home-assistant/pi-gen/releases/tag/v.1.3.2]]
 
+[[ESPlorer Download|https://esp8266.ru/esplorer/#download]] *Download ESPlorer.zip (v 0.2.0-rc6)*
+
 [[Arduino Client for MQTT|https://github.com/knolleary/pubsubclient]]
 
 [[Weather Station from a Raspberry Pi|https://www.raspberrypi.org/education/weather-station/]]
  (not for this year but a potential future expansion idea.) 
 
 [[How to use the Relay|https://sites.google.com/site/summerfuelrobots/arduino-sensor-tutorials/2-channel-relay-module]]
-
-[[ESPlorer Download|https://esp8266.ru/esplorer/#download]] *Download ESPlorer.zip (v 0.2.0-rc6)*
