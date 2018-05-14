@@ -1,3 +1,3 @@
-Welcome to GREC's Greenhouse Automation wiki!
+**Welcome to GREC's Greenhouse Automation wiki!**
 
-This wiki will be used to help future years to understand and further our greenhouse project.
+**This wiki will be used to help future years to understand and further our greenhouse project.**
