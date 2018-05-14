@@ -1,4 +1,4 @@
-This page will give a basic idea of what this project uses.
+**This page will give a basic idea of what this project uses.**
 
 Using Hassbian
 
