@@ -1,1 +1,1 @@
-1 temperature sensor per greenhouse because we are *cheap*
+1 temperature sensor per greenhouse: can upgrade if needed
