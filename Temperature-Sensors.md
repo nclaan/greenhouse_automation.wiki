@@ -1,0 +1,1 @@
+Check temp every hour
