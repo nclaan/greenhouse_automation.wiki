@@ -1,1 +1,1 @@
-]
+DHT22 are the replacement temperature sensors.
