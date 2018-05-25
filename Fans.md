@@ -1,1 +1,1 @@
-*Fill in later*
+Two fans per greenhouse.
