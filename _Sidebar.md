@@ -8,6 +8,8 @@
 
 [[Fans|https://github.com/nclaan/greenhouse_automation/wiki/Fans]]
 
+[[Temperature Sensors|https://github.com/nclaan/greenhouse_automation/wiki/Temperature-Sensors]]
+
 [[BME280|https://github.com/nclaan/greenhouse_automation/wiki/BME280]]
 
 [[DHT22|https://github.com/nclaan/greenhouse_automation/wiki/DHT22]]
@@ -15,5 +17,3 @@
 [[Water Pump|https://github.com/nclaan/greenhouse_automation/wiki/Water-Pump]]
 
 [[Links|https://github.com/nclaan/greenhouse_automation/wiki/Links]]
-
-[[Temperature Sensors|https://github.com/nclaan/greenhouse_automation/wiki/Temperature-Sensors]]
