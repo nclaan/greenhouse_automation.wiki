@@ -8,6 +8,8 @@
 
 [[BME280 Datasheet|https://cdn-shop.adafruit.com/datasheets/BST-BME280_DS001-10.pdf]]
 
+[[DHT22 Datasheet|https://cdn-shop.adafruit.com/datasheets/Digital+humidity+and+temperature+sensor+AM2302.pdf]]
+
 [[Relay Datasheet|http://www.circuitbasics.com/wp-content/uploads/2015/11/SRD-05VDC-SL-C-Datasheet.pdf]]
 
 [[Hassbian Download|https://github.com/home-assistant/pi-gen/releases/tag/v.1.3.2]]
