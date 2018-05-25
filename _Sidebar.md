@@ -16,3 +16,4 @@
 
 [[Links|https://github.com/nclaan/greenhouse_automation/wiki/Links]]
 
+[[Temperature|https://github.com/nclaan/greenhouse_automation/wiki/Temperature-Sensors]]
