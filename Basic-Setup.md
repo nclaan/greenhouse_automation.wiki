@@ -10,4 +10,4 @@ ESP8266 Wifi-Duinos
 
 Current Stuff:
 
-1 relay, 1 pump, 4 fans per greenhouse, 3 temperature sensors, 3 arduinos
+1 relay, 1 pump, 12 fans, 3 temperature sensors, 3 arduinos
