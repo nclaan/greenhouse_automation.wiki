@@ -12,4 +12,4 @@ DHT22 Temperature sensor are used instead of BME280 because we could not get it 
 
 Current Stuff:
 
-1 Relay, 1 Pump
+1 Relay, 1 Pump, 4 fans per greenhouse, 3 temperature sensors,
