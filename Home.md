@@ -9,3 +9,7 @@ For future editing look at current work for optimal greatness.
 Quick Notes:
 
 DHT22 Temperature sensor are used instead of BME280 because we could not get it to work.
+
+Current Stuff:
+
+1 Relay, 1 Pump
