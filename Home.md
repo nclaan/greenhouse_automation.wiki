@@ -1,6 +1,6 @@
 **Welcome to GREC's Greenhouse Automation wiki!**
 
-This a student project by the GREC Computer Engineering Class!
+This a student project by the GREC's Computer Engineering Class!
 
 This wiki will be used to help future years to understand and further our greenhouse project.
 
