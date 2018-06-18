@@ -24,3 +24,5 @@
 [[How to use the Relay|https://sites.google.com/site/summerfuelrobots/arduino-sensor-tutorials/2-channel-relay-module]]
 
 [SimpleTimer.h library](https://github.com/jfturcot/SimpleTimer)
+
+`[MQTT Quick Tutorial](https://www.baldengineer.com/mqtt-tutorial.html)`
