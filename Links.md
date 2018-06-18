@@ -25,4 +25,4 @@
 
 [SimpleTimer.h library](https://github.com/jfturcot/SimpleTimer)
 
-`[MQTT Quick Tutorial](https://www.baldengineer.com/mqtt-tutorial.html)`
+[MQTT Quick Tutorial](https://www.baldengineer.com/mqtt-tutorial.html)
