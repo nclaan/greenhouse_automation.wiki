@@ -8,9 +8,13 @@ MQTT will also be used to document data from greenhouse.
 
 ESP8266 Wifi-Duinos
 
+Download latest version for Linux through the Arduino website, DO NOT GO THROUGH SYNAPTIC PACKAGE MANAGER.
+
 Board Manager Settings:
 
-Board Manager Link http://arduino.esp8266.com/stable/package_esp8266com_index.json *Copy and Paste into Preferences* Use Board NodeMCU 1.0. For Programmer Use AVRISP mkll. Should use Serial Monitor to see errors in the code or see what is going on as it is running.
+Board Manager Link http://arduino.esp8266.com/stable/package_esp8266com_index.json *Copy and Paste into Preferences, then enter board manager and install the esp8266 board. Use Board NodeMCU 1.0. For Programmer Use AVRISP mkll. 
+
+Use Serial Monitor to see errors in the code or see what is going on as it is running.
 
 Current Equipment in Use:
 
