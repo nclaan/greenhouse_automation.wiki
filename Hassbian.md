@@ -6,4 +6,4 @@ To update the site with your edits on the pi you will need to restart the pi.
 
 Learning how to use add-ons properly is and will be hard, so feel free to edit this page.
 
-The hassbian pi’s username is pi and the password is 13371337
+The hassbian pi’s username is pi and the password is raspberry
