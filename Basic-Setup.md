@@ -1,5 +1,7 @@
 **This page will give a basic idea of what this project uses.**
 
+To flash to the esp8266 on Linux i had to run Arduino IDE as a root, to do this find the file install location then typing the directory in terminal with sudo in front. http://arduino.esp8266.com/stable/package_esp8266com_index.json this is what I have to type.
+
 Using Hassbian
 
 Going to use mosquito protocol AKA MQTT
