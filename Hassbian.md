@@ -9,3 +9,26 @@ Learning how to use add-ons properly is and will be hard, so feel free to edit t
 The hassbian pi’s username is pi and the password is raspberry
 
 After you are done this go to this website ( https://www.home-assistant.io/docs/installation/hassbian/common-tasks/ ) and type the command $ hassbian-config show and then type $ sudo hassbian-config install mosquitto
+
+After this we did the command $ sudo hassbian-config install configurator
+
+In order to get to this location and edit the configurator you type:
+$ cd .. 
+$ cd homeassistant 
+$ sudo nano ./configuration.yaml
+
+We typed this to get to the online configurator
+( 
+panel_iframe:
+  configurator:
+    title: Configurator
+    icon: mdi:wrench
+    url: http://192.168.0.100:3218 (the ip is dependent on your Pi's ip)
+
+) into the configuration.yaml file. 
+
+
+
+To access the configurator from online you type the ip of the pi and the port :3218
+
+
