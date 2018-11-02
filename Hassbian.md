@@ -29,6 +29,6 @@ panel_iframe:
 
 
 
-To access the configurator from online you type the ip of the pi and the port :3218
+To access the configurator from online you type the ip of the pi and the port :3218 into your online browser.
 
 
