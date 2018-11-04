@@ -31,4 +31,7 @@ panel_iframe:
 
 To access the configurator from online you type the ip of the pi and the port :3218 into your online browser.
 
+Then to boot the configurator at the reboot of a pi, you have to type $ crontab -e into the terminal and then select item number two, also known as nano text editor. After you have done this type 
+$ @reboot /home/homeassistant/configurator.py
+
 
