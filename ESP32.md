@@ -11,5 +11,5 @@ To get the board manager and libraries into Arduino IDE you go to this link ( ht
 After you have input the URL into the right area go into you board manager by hitting the tool's drop down menu and clicking board manager, after you are into the board manager type esp32 into the search bar and scroll to the bottem of the screen and hit install WEDO 2.0 BLE for esp32
 
 
-        greenhouse_automation/images/How to install esp32.png
+ 	How to install esp32.png
       
