@@ -6,6 +6,8 @@
 
 [[ESP8266|https://github.com/nclaan/greenhouse_automation/wiki/ESP8266]]
 
+[[ESP32|https://github.com/nclaan/greenhouse_automation/wiki/ESP32]]
+
 [[Fans|https://github.com/nclaan/greenhouse_automation/wiki/Fans]]
 
 [[Temperature Sensors|https://github.com/nclaan/greenhouse_automation/wiki/Temperature-Sensors]]
