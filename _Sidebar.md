@@ -18,7 +18,7 @@
 
 [[Water Pump|https://github.com/nclaan/greenhouse_automation/wiki/Water-Pump]]
 
-[Hassbian](https://github.com/nclaan/greenhouse_automation/wiki/Hassbian)
+[Hassio](https://github.com/nclaan/greenhouse_automation/wiki/Hassio)
 
 [Libraries](https://github.com/nclaan/greenhouse_automation/wiki/Libraries)
 
