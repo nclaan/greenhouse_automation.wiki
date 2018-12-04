@@ -12,7 +12,7 @@
 
 [[Temperature Sensors|https://github.com/nclaan/greenhouse_automation/wiki/Temperature-Sensors]]
 
-[[BMP280|https://github.com/nclaan/greenhouse_automation/wiki/BMP280]]
+[[BME280 and BMP280|https://github.com/nclaan/greenhouse_automation/wiki/BME280-and-BMP280]]
 
 [[DHT22|https://github.com/nclaan/greenhouse_automation/wiki/DHT22]]
 
