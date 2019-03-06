@@ -1,0 +1,3 @@
+A Pi Weather Station is a kit you can buy where you can make your own weather station. We will be making the weather station measure temperature and humidity, we will also be measuring wind speed and wind direction.
+
+How to set up the BME280 with the Pi Weather Station:
