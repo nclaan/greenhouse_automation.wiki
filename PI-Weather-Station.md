@@ -2,3 +2,5 @@ A Pi Weather Station is a kit you can buy where you can make your own weather st
 
 How to set up the [[BME280 wit the Pi Weather Station|https://github.com/nclaan/greenhouse_automation/wiki/BME280-Pi-Weather-Station]]
 
+How to set up the [[Wind speed sensor for Pi Weather Station|https://github.com/nclaan/greenhouse_automation/wiki/Wind-Speed-with-Pi-Weather-Station]]
+
