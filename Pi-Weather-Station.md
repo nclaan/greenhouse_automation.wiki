@@ -1,0 +1,1 @@
+The Pi weather station is a weather station kit you can buy for a raspberry pi. We will be setting up a humidity and temperature sensor, wind direction sensor and wind speed sensor.
