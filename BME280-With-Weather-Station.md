@@ -1,0 +1,1 @@
+To wire the BME280 with the Pi Weather Station, go to this link ( https://petermolnar.net/raspberry-pi-bme280-si1145-collectd-mosquitto/ ) and follow the directions on the website. We suggest to use sudo infront of all git clone commands.
